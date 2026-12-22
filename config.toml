@@ -139,12 +139,12 @@ confirm_destructive = true  # shut down / restart require a spoken "yes"
 "extension manager" = "com.mattjakeman.ExtensionManager"
 "postman" = "postman_postman"
 "obs" = "com.obsproject.Studio"
-# Chrome web apps installed on this machine. "whatsapp" is not in the speech
+# Browser web apps (Brave and Chrome) on this machine. "whatsapp" is not in the speech
 # model's lexicon, but "whats app" is - the spoken alias only has to map to an
 # intent, it does not have to match the brand's spelling.
-"whats app web" = "chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Default"
-"whats app" = "chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Default"
-"youtube music" = "chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default"
+"whats app web" = "brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default"
+"whats app" = "brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default"
+"youtube music" = "brave-cinhimbnkkaeohfgghhklpknlkffjgod-Default"
 "apple music" = "chrome-blgdilankhbcpipclgpdndahbehalgkh-Default"
 "click up" = "chrome-edcmabgkbicempmpgmniellhbjopafjh-Default"
 
